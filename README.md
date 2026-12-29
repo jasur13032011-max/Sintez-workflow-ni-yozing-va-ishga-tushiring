@@ -1,0 +1,1 @@
+# Sintez-workflow-ni-yozing-va-ishga-tushiring
